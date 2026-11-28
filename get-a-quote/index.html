@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a Quote | Devon &amp; Cornwall | SRD Bricklaying Ltd</title>
+<meta name="description" content="Get an instant estimate for your building project from SRD Bricklaying Ltd. Enter your dimensions to see the block requirement and price.">
+<link rel="canonical" href="https://srdbricklaying.co.uk/get-a-quote/">
+<meta property="og:title" content="Get a Quote | Devon &amp; Cornwall | SRD Bricklaying Ltd">
+<meta property="og:description" content="Get an instant estimate for your building project from SRD Bricklaying Ltd. Enter your dimensions to see the block requirement and price.">
+<meta property="og:image" content="https://srdbricklaying.co.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-101419.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://srdbricklaying.co.uk/get-a-quote/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://srdbricklaying.co.uk/wp-content/uploads/2025/11/cd471b_9690763b7f0f41a282dd0755b2128523mv2.png">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="topbar"><div class="wrap">
+<ul>
+<li><a href="tel:07494920401">Scott: 07494 920401</a></li>
+<li><a href="tel:07850190757">Sam: 07850 190757</a></li>
+<li><a href="mailto:info@srdbricklaying.co.uk">info@srdbricklaying.co.uk</a></li>
+<li><a href="https://www.facebook.com/p/SRD-Bricklaying-Ltd-61558478600295/" rel="noopener">Facebook</a></li>
+</ul></div></div>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../"><img src="https://srdbricklaying.co.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-101419.png" alt="SRD Bricklaying Ltd" width="200" height="auto"></a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+<label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+<nav aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../new-builds/">New Builds</a></li><li><a href="../industrial/">Industrial</a></li><li><a href="../house-extensions/">House Extensions</a></li><li><a href="../get-a-quote/" aria-current="page">Get a Quote</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+</div></header>
+<main id="content">
+<section class="hero"><div class="wrap">
+<h1>GET A QUOTE</h1>
+<p class="lead">Work out a quick estimate for your building project below, or call us to arrange a site visit and a detailed quote.</p>
+<p><a class="btn" href="tel:07494920401">07494 920401</a></p>
+</div></section>
+<section class="quote-section">
+  <div class="quote-container">
+    <h2>Get an Instant Project Quote</h2>
+    <p class="subtitle">Enter the dimensions of your building and we’ll calculate the block requirement and price.</p>
+
+    <div class="quote-form">
+      <div class="input-group">
+        <label for="length">Length (m)</label>
+        <input type="number" id="length" min="0" step="0.1" placeholder="e.g. 12">
+      </div>
+
+      <div class="input-group">
+        <label for="width">Width (m)</label>
+        <input type="number" id="width" min="0" step="0.1" placeholder="e.g. 8">
+      </div>
+
+      <div class="input-group">
+        <label for="height">Height (m)</label>
+        <input type="number" id="height" min="0" step="0.1" placeholder="e.g. 2.7">
+      </div>
+
+      <button onclick="calculateQuote()" class="calc-btn">Calculate Quote</button>
+    </div>
+
+    <div id="result" class="result-box" style="display: none;">
+      <h3>Your Quote</h3>
+      <div class="result-grid">
+        <div>
+          <span class="label">Wall Area</span>
+          <span id="area" class="value"></span>
+        </div>
+        <div>
+          <span class="label">Blocks Required</span>
+          <span id="blocks" class="value"></span>
+        </div>
+        <div class="total">
+          <span class="label">Estimated Total</span>
+          <span id="total" class="value price"></span>
+        </div>
+      </div>
+      <p class="note">Based on 10 blocks per m² at £1.50 per block. Final quote may vary after site survey.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .quote-section {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f8f9fa;
+    padding: 60px 20px;
+  }
+
+  .quote-container {
+    max-width: 520px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  }
+
+  .quote-container h2 {
+    margin: 0 0 8px;
+    font-size: 1.75rem;
+    color: #1a1a1a;
+  }
+
+  .subtitle {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+  }
+
+  .quote-form {
+    display: grid;
+    gap: 18px;
+  }
+
+  .input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+  }
+
+  .input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+  }
+
+  .input-group input:focus {
+    outline: none;
+    border-color: var(--brick);
+    box-shadow: 0 0 0 3px rgba(168, 67, 42, 0.18);
+  }
+
+  .calc-btn {
+    margin-top: 10px;
+    background: var(--brick);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .calc-btn:hover {
+    background: var(--brick-dark);
+  }
+
+  .result-box {
+    margin-top: 30px;
+    padding: 24px;
+    background: #fbf3ef;
+    border-radius: 12px;
+    border: 1px solid #e6c9bd;
+  }
+
+  .result-box h3 {
+    margin: 0 0 18px;
+    font-size: 1.2rem;
+  }
+
+  .result-grid {
+    display: grid;
+    gap: 14px;
+  }
+
+  .result-grid .label {
+    display: block;
+    font-size: 0.85rem;
+    color: #555;
+  }
+
+  .result-grid .value {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a1a1a;
+  }
+
+  .result-grid .total {
+    margin-top: 8px;
+    padding-top: 14px;
+    border-top: 1px solid #e6c9bd;
+  }
+
+  .result-grid .price {
+    font-size: 1.6rem;
+    color: var(--brick);
+  }
+
+  .note {
+    margin: 18px 0 0;
+    font-size: 0.8rem;
+    color: #666;
+  }
+</style>
+
+<script>
+  function calculateQuote() {
+    const length = parseFloat(document.getElementById('length').value);
+    const width  = parseFloat(document.getElementById('width').value);
+    const height = parseFloat(document.getElementById('height').value);
+
+    if (!length || !width || !height || length <= 0 || width <= 0 || height <= 0) {
+      alert('Please enter valid dimensions greater than zero.');
+      return;
+    }
+
+    // Wall area calculation (all four walls)
+    const wallArea = 2 * (length + width) * height;
+    const blocks   = wallArea * 10;
+    const total    = blocks * 1.50;
+
+    document.getElementById('area').textContent   = wallArea.toFixed(1) + ' m²';
+    document.getElementById('blocks').textContent = Math.ceil(blocks).toLocaleString() + ' blocks';
+    document.getElementById('total').textContent  = '£' + total.toFixed(2);
+
+    document.getElementById('result').style.display = 'block';
+  }
+</script>
+</main>
+<footer class="site-footer"><div class="wrap grid4">
+<div><a href="../"><img src="https://srdbricklaying.co.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-101419.png" alt="SRD Bricklaying Ltd" class="foot-logo"></a>
+<p>SRD BRICKLAYING LTD, registered as a limited company in England and Wales under company number: 15554093.</p></div>
+<div><h3>Contact Details</h3><ul class="plain">
+<li><a href="tel:07494920401">Scott: 07494 920401</a></li>
+<li><a href="tel:07850190757">Sam: 07850 190757</a></li>
+<li><a href="mailto:info@srdbricklaying.co.uk">info@srdbricklaying.co.uk</a></li>
+<li>C/O Sound Accountancy Services Ltd, Unit2, 19 Phoenix Street, Plymouth, Devon, England, PL1 3DN</li>
+</ul>
+<h3>Business Hours</h3>
+<p><strong>Monday – Saturday:</strong> 08:00 – 17:30<br><strong>Sunday:</strong> Closed</p>
+<p><a href="https://www.facebook.com/p/SRD-Bricklaying-Ltd-61558478600295/" rel="noopener">Facebook</a></p></div>
+<div class="areas"><h3>Service Areas</h3><ul class="plain two-col"><li>Devon, UK</li><li>Truro, UK</li><li>Exeter, UK</li><li>Newquay, UK</li><li>Plymouth, UK</li><li>Cornwall, UK</li><li>Bude EX23, UK</li><li>Barnstaple, UK</li><li>Bodmin PL30, UK</li><li>Lifton PL16, UK</li><li>Bideford EX39, UK</li><li>Liskeard PL14, UK</li><li>Tavistock PL19, UK</li><li>Callington PL17, UK</li><li>Holsworthy EX22, UK</li><li>Launceston PL15, UK</li><li>Okehampton EX20, UK</li><li>Wadebridge PL27, UK</li><li>Saint Austell PL25, UK</li><li>Cheriton Bishop, Exeter EX6 6HY, UK</li></ul></div>
+<div><h3>Get in Touch</h3><p>Call us, or send an email and we’ll get back to you.</p>
+<a class="btn" href="mailto:info@srdbricklaying.co.uk">Email us</a></div>
+</div>
+<div class="legal"><div class="wrap">
+<a href="https://osamweb.com/cookies-privacy-policy/" rel="noopener">Cookies &amp; Privacy Policy</a> |
+<a href="https://osamweb.com/website-terms-conditions/" rel="noopener">Website Terms &amp; Conditions</a>
+</div></div>
+</footer>
+</body>
+</html>

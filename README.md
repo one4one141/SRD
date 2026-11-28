@@ -6,6 +6,7 @@ Static copy of https://srdbricklaying.co.uk/ (Home, New Builds, Industrial, Hous
 
 ```
 index.html                  Home
+get-a-quote/index.html      Block quote calculator
 new-builds/index.html
 industrial/index.html
 house-extensions/index.html
