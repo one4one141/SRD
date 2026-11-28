@@ -45,6 +45,8 @@ git push
 
 - Page text, headings, links, phone numbers, address, hours and service areas match the live site as of 28 November 2026.
 - Layout and colours are a close approximation, not a pixel copy of the WordPress/Elementor theme.
-- The original site's contact form can't work on GitHub Pages (no server), so the "Get in Touch" form is replaced by an email button. To restore a form, use a service such as Formspree or Web3Forms.
+- Design follows the live site: black logo block, charcoal contact bar, grey nav with red active tab, Bebas Neue headings, Inter body text (both loaded from Google Fonts), grey cards, red call bars and black footer with red bottom edge.
+- The footer "Get in Touch" form opens the visitor's email app addressed to info@srdbricklaying.co.uk, because GitHub Pages has no server to receive forms. For a real form, use Formspree or Web3Forms and point the form's `action` at it.
+- The homepage hero and service tiles use dark placeholders/photos I matched by eye; swap the image URLs in `index.html` if any are wrong.
 - The Facebook, cookie policy and terms links point to the original destinations.
 - If you use a custom domain on GitHub Pages, add a `CNAME` file containing the domain.
