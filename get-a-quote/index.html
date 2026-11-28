@@ -80,7 +80,7 @@
           <span id="total" class="value price"></span>
         </div>
       </div>
-      <p class="note">Based on 10 blocks per m² at £1.50 per block. Final quote may vary after site survey.</p>
+      <p class="note">Based on 10 blocks per m² at £2.30 per block. Final quote may vary after site survey.</p>
     </div>
   </div>
 </section>
@@ -219,7 +219,7 @@
     // Wall area calculation (all four walls)
     const wallArea = 2 * (length + width) * height;
     const blocks   = wallArea * 10;
-    const total    = blocks * 1.50;
+    const total    = blocks * 2.30;
 
     document.getElementById('area').textContent   = wallArea.toFixed(1) + ' m²';
     document.getElementById('blocks').textContent = Math.ceil(blocks).toLocaleString() + ' blocks';
