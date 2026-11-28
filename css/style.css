@@ -47,6 +47,7 @@ h3{font-size:1.9rem}
 .site-header nav a:hover{background:#666}
 .site-header nav a[aria-current]{background:var(--red)}
 .nav-toggle,.burger{display:none}
+.head-top .short{display:none}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;padding:12px 24px;border-radius:3px;text-decoration:none;font-weight:500;border:2px solid var(--red)}
@@ -188,25 +189,41 @@ body .note{color:#cfcfcf}
   .head-top a{font-size:1rem}
 }
 @media (max-width:820px){
-  .site-header{grid-template-columns:1fr}
-  .logo img{width:150px}
-  .head-top ul{gap:4px 16px}
-  .burger{display:flex;align-items:center;gap:10px;cursor:pointer;padding:14px 20px;background:var(--grey);color:#fff;font-family:var(--head);font-size:1.4rem;letter-spacing:.05em}
+  .site-header{display:flex;flex-wrap:wrap;align-items:center;position:static;background:var(--black)}
+  .head-right{display:contents}
+  .logo{order:1;flex:1;justify-content:flex-start;padding:8px 16px}
+  .logo img{width:auto;height:64px;max-height:64px}
+  .burger{order:2;display:flex;align-items:center;gap:10px;cursor:pointer;padding:0 20px;margin-right:4px;height:48px;background:var(--red);color:#fff;font-family:var(--head);font-size:1.4rem;letter-spacing:.05em;border-radius:3px}
   .burger b{font-weight:400}
-  .burger span,.burger span::before,.burger span::after{display:block;width:26px;height:3px;background:#fff;position:relative;content:""}
-  .burger span::before{position:absolute;top:-8px}
-  .burger span::after{position:absolute;top:8px}
-  .site-header nav{display:none}
+  .burger span,.burger span::before,.burger span::after{display:block;width:22px;height:3px;background:#fff;position:relative;content:""}
+  .burger span::before{position:absolute;top:-7px}
+  .burger span::after{position:absolute;top:7px}
+  .head-top{order:3;flex:0 0 100%;margin-top:8px;background:var(--charcoal)}
+  .head-top ul{width:100%;padding:0;gap:0;flex-wrap:nowrap}
+  .head-top li{flex:1;text-align:center}
+  .head-top li.hide-m{display:none}
+  .head-top a{justify-content:center;width:100%;padding:12px 6px;font-size:1rem}
+  .head-top li+li{border-left:1px solid #3d3d3d}
+  .head-top .full{display:none}
+  .head-top .short{display:inline}
+  .site-header nav{order:4;flex:0 0 100%;display:none}
   .nav-toggle:checked ~ nav{display:block}
   .site-header nav ul{flex-direction:column}
+  .site-header nav a{text-align:left;padding:16px 20px;border-top:1px solid #6a6a6a}
   .split .wrap,.contact .wrap{grid-template-columns:1fr}
   .split.flip .pic{order:0}
   .badges .wrap,.tiles{grid-template-columns:1fr}
   .tile{aspect-ratio:16/10}
   .gallery .wrap{grid-template-columns:repeat(2,1fr)}
-  .hero{padding:70px 0 130px}
+  .hero{padding:44px 0 110px}
+  .hero-short{padding:40px 0}
+  .hero .eyebrow{letter-spacing:.2em;font-size:.8rem}
+  h1{font-size:clamp(2.6rem,12vw,3.4rem)}
+  .badges{margin-top:-70px}
   .panel{padding:40px 24px}
-  .callbar h2,.callbar h3{font-size:1.7rem}
+  .callbar{padding:16px}
+  .callbar h2,.callbar h3{font-size:1.6rem}
+  .card{padding:26px 22px}
 }
 @media (max-width:560px){
   .grid4{grid-template-columns:1fr}
